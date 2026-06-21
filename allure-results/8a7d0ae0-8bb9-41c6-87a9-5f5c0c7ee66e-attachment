@@ -1,0 +1,33 @@
+2026-06-19 01:22:59 DEBUG BaseTest:30 - Json file manager initialization
+2026-06-19 01:22:59 DEBUG BaseTest:34 - Configuration file manager initialization
+2026-06-19 01:23:00 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-06-19 01:23:00 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-06-19 01:23:00 DEBUG BaseTest:36 - Excel file manager initialization
+2026-06-19 01:23:00 DEBUG BaseTest:38 - CSV file manager initialization
+2026-06-19 01:23:03 INFO  LoginTest:19 - Starting test case is to verify the login functionality with valid credentials
+2026-06-19 01:23:03 INFO  LoginTest:20 - open site on url : https://www.saucedemo.com
+2026-06-19 01:23:04 DEBUG LoginTest:22 - site opened
+2026-06-19 01:23:04 INFO  LoginTest:24 - check if the user name is displayed
+2026-06-19 01:23:04 DEBUG LoginTest:26 - the user name is displayed
+2026-06-19 01:23:04 INFO  LoginTest:27 - check if the user name is enabled
+2026-06-19 01:23:05 DEBUG LoginTest:31 - the user name is enabled
+2026-06-19 01:23:05 INFO  LoginTest:32 - check if the password is displayed
+2026-06-19 01:23:05 DEBUG LoginTest:34 - the password is displayed
+2026-06-19 01:23:05 INFO  LoginTest:35 - check the password is enabled
+2026-06-19 01:23:05 INFO  BaseTest:52 - Driver Closed
+2026-06-20 09:32:29 DEBUG BaseTest:30 - Json file manager initialization
+2026-06-20 09:32:29 DEBUG BaseTest:34 - Configuration file manager initialization
+2026-06-20 09:32:30 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-06-20 09:32:30 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-06-20 09:32:31 DEBUG BaseTest:36 - Excel file manager initialization
+2026-06-20 09:32:31 DEBUG BaseTest:38 - CSV file manager initialization
+2026-06-20 09:32:48 INFO  LoginTest:19 - Starting test case is to verify the login functionality with valid credentials
+2026-06-20 09:32:48 INFO  LoginTest:20 - open site on url : https://www.saucedemo.com
+2026-06-20 09:32:51 DEBUG LoginTest:22 - site opened
+2026-06-20 09:32:51 INFO  LoginTest:24 - check if the user name is displayed
+2026-06-20 09:32:51 DEBUG LoginTest:26 - the user name is displayed
+2026-06-20 09:32:51 INFO  LoginTest:27 - check if the user name is enabled
+2026-06-20 09:32:52 DEBUG LoginTest:31 - the user name is enabled
+2026-06-20 09:32:52 INFO  LoginTest:32 - check if the password is displayed
+2026-06-20 09:32:52 DEBUG LoginTest:34 - the password is displayed
+2026-06-20 09:32:52 INFO  LoginTest:35 - check the password is enabled
